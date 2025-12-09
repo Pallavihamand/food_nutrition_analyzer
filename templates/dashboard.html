@@ -1,0 +1,140 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="max-w-4xl w-full bg-white rounded-2xl shadow-lg p-6">
+  <h2 class="text-2xl font-semibold text-emerald-700 mb-6 text-center">
+    Welcome {{ user.name }} 🌱
+  </h2>
+
+  <!-- Food Search -->
+  <div class="flex flex-col md:flex-row gap-3 mb-6">
+    <input id="foodInput" type="text" placeholder="Enter food name..."
+      class="flex-grow border p-3 rounded-lg" />
+    <button id="searchBtn"
+      class="bg-emerald-500 text-white px-5 py-3 rounded-lg hover:bg-emerald-600">
+      Search
+    </button>
+  </div>
+
+  <!-- Image Upload -->
+  <div class="flex flex-col md:flex-row gap-3 mb-6">
+    <input id="imageUpload" type="file" accept="image/*"
+      class="flex-grow border p-3 rounded-lg" />
+    <button id="uploadBtn"
+      class="bg-blue-500 text-white px-5 py-3 rounded-lg hover:bg-blue-600">
+      Upload
+    </button>
+  </div>
+
+  <!-- Output -->
+  <div id="output" class="hidden bg-emerald-50 p-4 rounded-lg">
+    <h3 id="foodTitle" class="text-xl font-semibold text-emerald-700"></h3>
+    <div id="nutritionDetails" class="mt-2"></div>
+    <img id="chartImg" class="mt-4 rounded-lg hidden" />
+    <div id="advice" class="mt-4 text-gray-700 text-sm"></div>
+  </div>
+
+  <!-- Weekly Report -->
+  <div class="mt-8 border-t pt-6">
+    <h3 class="text-xl font-semibold text-gray-700 mb-3">
+      📊 Weekly Calorie Report
+    </h3>
+    <button id="reportBtn"
+      class="bg-orange-500 text-white px-5 py-3 rounded-lg hover:bg-orange-600">
+      Generate Report
+    </button>
+    <img id="weeklyChart" class="mt-4 w-full rounded-lg hidden" />
+  </div>
+
+  <!-- Logout -->
+  <div class="text-center mt-8">
+    <button id="logoutBtn"
+      class="bg-red-500 text-white px-5 py-3 rounded-lg hover:bg-red-600">
+      Logout
+    </button>
+  </div>
+</div>
+
+<script>
+  // ✅ Helper: Show Nutrition
+  function showNutrition(data) {
+    document.getElementById("output").classList.remove("hidden");
+    document.getElementById("foodTitle").textContent = data.food;
+    document.getElementById("nutritionDetails").innerHTML = `
+      <p><b>Calories:</b> ${data.calories} kcal</p>
+      <p><b>Protein:</b> ${data.protein} g</p>
+      <p><b>Carbs:</b> ${data.carbs} g</p>
+      <p><b>Fat:</b> ${data.fat} g</p>
+    `;
+
+    if (data.chart_path) {
+      // ✅ FIXED: use exact chart path from backend
+      document.getElementById("chartImg").src = data.chart_path;
+      document.getElementById("chartImg").classList.remove("hidden");
+    }
+
+    // Simple calorie advice
+    let advice = "";
+    if (data.calories < 100) {
+      advice = "🥗 Light and healthy! Perfect for snacks or weight control.";
+    } else if (data.calories < 300) {
+      advice = "🍱 Good choice for a balanced meal component.";
+    } else {
+      advice = "🍔 High calorie! Best to enjoy occasionally.";
+    }
+    document.getElementById("advice").textContent = advice;
+  }
+
+  // ✅ 1. Food Search
+  document.getElementById("searchBtn").addEventListener("click", async () => {
+    const food = document.getElementById("foodInput").value.trim();
+    if (!food) return alert("Please enter a food name");
+
+    const response = await fetch(`/nutrition/${food}`);
+    const data = await response.json();
+
+    if (!response.ok) return alert(data.detail || "Food not found!");
+    showNutrition(data);
+  });
+
+  // ✅ 2. Image Upload
+  document.getElementById("uploadBtn").addEventListener("click", async () => {
+    const fileInput = document.getElementById("imageUpload");
+    if (!fileInput.files.length) return alert("Please select an image file");
+    const formData = new FormData();
+    formData.append("file", fileInput.files[0]);
+
+    const response = await fetch(`/upload/`, { method: "POST", body: formData });
+    const result = await response.json();
+
+    if (!response.ok) return alert(result.detail || "Upload failed!");
+
+    // Use predicted food + nutrition details
+    showNutrition({
+      food: result.predicted_food,
+      ...result.nutrition,
+      chart_path: result.chart_path,
+    });
+  });
+
+  // ✅ 3. Weekly Report
+  document.getElementById("reportBtn").addEventListener("click", async () => {
+    const userId = "{{ user.id }}";
+    const response = await fetch(`/weekly-report/${userId}`);
+    const result = await response.json();
+
+    if (!response.ok) return alert(result.detail || "No report found");
+
+    // ✅ FIXED: use returned path directly
+    document.getElementById("weeklyChart").src = result.chart_path;
+    document.getElementById("weeklyChart").classList.remove("hidden");
+  });
+
+  // ✅ 4. Logout
+  document.getElementById("logoutBtn").addEventListener("click", async () => {
+    await fetch("/logout");
+    alert("Logged out successfully!");
+    window.location.href = "/";
+  });
+</script>
+{% endblock %}
+

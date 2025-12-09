@@ -1,0 +1,1001 @@
+food,calories,protein,carbs,fat
+Apple,52.0,0.3,14.0,0.2
+Banana,96.0,1.3,27.0,0.3
+Orange,47.0,0.9,12.0,0.1
+Mango,60.0,0.8,15.0,0.4
+Watermelon,30.0,0.6,8.0,0.2
+Strawberry,33.0,0.7,8.0,0.3
+Pineapple,50.0,0.5,13.0,0.1
+Grapes,69.0,0.7,18.0,0.2
+Papaya,43.0,0.5,11.0,0.3
+Avocado,160.0,2.0,9.0,15.0
+Blueberry,57.0,0.7,14.0,0.3
+Cherry,50.0,1.0,12.0,0.3
+Kiwi,41.0,1.1,10.0,0.4
+Guava,68.0,2.6,14.0,1.0
+Pomegranate,83.0,1.7,19.0,1.2
+Tomato,18.0,0.9,4.0,0.2
+Potato,77.0,2.0,17.0,0.1
+Onion,40.0,1.1,9.0,0.1
+Carrot,41.0,0.9,10.0,0.2
+Spinach,23.0,2.9,3.6,0.4
+Broccoli,34.0,2.8,7.0,0.4
+Cabbage,25.0,1.3,6.0,0.1
+Cauliflower,25.0,1.9,5.0,0.3
+Peas,81.0,5.4,14.0,0.4
+Corn,86.0,3.2,19.0,1.2
+Rice (cooked),130.0,2.7,28.0,0.3
+Wheat Flour,364.0,13.0,76.0,1.5
+Oats,389.0,17.0,66.0,7.0
+Quinoa,120.0,4.1,21.0,1.9
+Barley,354.0,12.0,73.0,2.3
+Bread (white),265.0,9.0,49.0,3.2
+Pasta (boiled),131.0,5.0,25.0,1.1
+Noodles,138.0,4.5,25.0,2.1
+Chapati,120.0,3.0,18.0,3.0
+Dosa,170.0,4.0,30.0,5.0
+Egg (boiled),155.0,13.0,1.1,11.0
+Chicken Breast (grilled),165.0,31.0,0.0,3.6
+Beef (cooked),250.0,26.0,0.0,15.0
+Fish (salmon),208.0,20.0,0.0,13.0
+Paneer,265.0,18.0,1.2,21.0
+Tofu,76.0,8.0,1.9,4.8
+Lentils,116.0,9.0,20.0,0.4
+Chickpeas,164.0,9.0,27.0,2.6
+Rajma (Kidney Beans),127.0,9.0,22.0,0.5
+Black Beans,132.0,9.0,24.0,0.5
+Peas (Japanese style),87.1,6.6,14.2,0.4
+Apple (Indian style),61.5,0.3,13.9,0.2
+Black Beans (Japanese style),144.1,10.4,24.1,0.5
+Guava (Japanese style),81.4,2.7,16.1,1.0
+Noodles (Italian style),140.4,5.7,22.3,2.5
+Pomegranate (Japanese style),97.5,1.9,17.4,1.1
+Tofu (Thai style),84.5,6.7,1.6,4.6
+Grapes (Italian style),73.9,0.9,21.5,0.2
+Apple (Japanese style),59.9,0.4,13.7,0.2
+Noodles (Chinese style),160.2,4.2,24.4,2.2
+Banana (Mexican style),103.5,1.1,31.3,0.3
+Beef (cooked) (Thai style),282.2,24.9,0.0,14.9
+Lentils (Italian style),124.8,7.6,20.5,0.4
+Guava (Mexican style),78.5,2.8,16.6,0.9
+Carrot (Italian style),48.7,0.7,10.3,0.2
+Tomato (Indian style),17.5,1.1,3.9,0.2
+Oats (Chinese style),438.2,15.1,57.9,6.9
+Cauliflower (Thai style),28.5,2.4,5.2,0.3
+Pomegranate (Thai style),79.4,1.7,20.9,1.2
+Egg (boiled) (Chinese style),147.3,15.1,1.0,10.2
+Broccoli (Chinese style),35.9,3.2,6.4,0.4
+Onion (Chinese style),41.0,1.0,9.5,0.1
+Cabbage (Indian style),26.4,1.5,6.3,0.1
+Cherry (Chinese style),59.0,1.1,9.7,0.3
+Lentils (Italian style),133.5,11.1,22.1,0.5
+Noodles (Italian style),125.3,4.4,28.7,2.0
+Papaya (Mexican style),44.7,0.6,9.1,0.3
+Peas (Japanese style),81.6,6.5,15.9,0.4
+Noodles (Chinese style),133.0,3.7,26.6,2.5
+Noodles (Japanese style),158.9,4.8,26.8,2.2
+Cauliflower (Italian style),23.7,1.8,5.6,0.3
+Dosa (Indian style),173.5,4.8,34.1,5.7
+Dosa (Italian style),187.9,4.9,24.3,4.8
+Guava (Mexican style),63.7,3.1,11.3,1.1
+Beef (cooked) (Thai style),287.5,24.8,0.0,14.4
+Barley (Indian style),420.1,14.5,77.9,2.7
+Chickpeas (Indian style),174.5,7.9,23.6,2.9
+Quinoa (Japanese style),129.1,4.3,20.5,2.3
+Broccoli (Italian style),37.0,2.3,6.3,0.5
+Apple (Thai style),59.6,0.2,16.7,0.2
+Pasta (boiled) (Indian style),127.9,6.2,21.1,1.1
+Orange (Indian style),48.3,1.1,13.4,0.1
+Quinoa (Chinese style),135.5,4.2,24.1,2.1
+Dosa (Japanese style),201.8,4.7,25.8,4.9
+Dosa (Chinese style),170.4,4.4,30.5,4.6
+Fish (salmon) (Thai style),201.0,18.6,0.0,13.2
+Beef (cooked) (Mexican style),281.0,29.7,0.0,17.1
+Chapati (Chinese style),135.2,3.4,18.4,3.5
+Egg (boiled) (Thai style),164.9,15.2,1.2,10.5
+Oats (Mexican style),406.3,21.1,60.9,6.6
+Tomato (Mexican style),16.7,1.1,3.5,0.2
+Strawberry (Thai style),38.2,0.7,8.7,0.4
+Tofu (Thai style),87.7,7.2,1.8,5.5
+Fish (salmon) (Italian style),211.2,24.6,0.0,14.8
+Egg (boiled) (Thai style),162.2,13.2,1.3,12.0
+Onion (Japanese style),43.1,1.0,8.3,0.1
+Lentils (Japanese style),127.6,9.5,19.6,0.4
+Pomegranate (Thai style),87.1,1.6,17.3,1.3
+Barley (Chinese style),341.9,15.3,72.1,2.4
+Cauliflower (Thai style),30.0,1.9,4.6,0.3
+Grapes (Indian style),71.9,0.6,16.7,0.2
+Orange (Mexican style),45.7,1.1,11.2,0.1
+Chapati (Thai style),143.7,3.0,19.0,2.8
+Tomato (Indian style),20.0,1.1,3.2,0.2
+Spinach (Thai style),26.1,2.5,3.1,0.4
+Barley (Chinese style),421.0,12.6,75.5,2.6
+Lentils (Indian style),117.2,10.6,22.8,0.5
+Blueberry (Mexican style),52.6,0.6,14.0,0.3
+Chicken Breast (grilled) (Japanese style),156.8,38.5,0.0,3.7
+Cherry (Thai style),46.4,0.9,13.4,0.3
+Rajma (Kidney Beans) (Indian style),120.4,9.0,20.3,0.5
+Chicken Breast (grilled) (Indian style),176.2,39.1,0.0,3.8
+Papaya (Italian style),48.2,0.6,10.1,0.3
+Paneer (Indian style),244.6,21.9,1.1,24.1
+Chapati (Japanese style),139.3,3.0,17.0,2.9
+Spinach (Indian style),21.5,2.6,3.9,0.4
+Onion (Thai style),46.9,1.3,10.4,0.1
+Quinoa (Mexican style),120.0,3.9,17.7,2.0
+Guava (Thai style),68.6,3.1,13.2,1.1
+Cabbage (Thai style),25.3,1.2,5.2,0.1
+Dosa (Chinese style),180.4,3.7,24.2,5.3
+Pomegranate (Italian style),86.7,2.1,22.0,1.1
+Broccoli (Indian style),35.4,3.3,5.7,0.4
+Wheat Flour (Japanese style),328.5,14.3,88.3,1.5
+Potato (Japanese style),75.5,2.4,18.7,0.1
+Rice (cooked) (Mexican style),122.7,3.4,31.5,0.3
+Paneer (Italian style),301.9,19.8,1.1,24.7
+Peas (Italian style),89.0,5.1,14.9,0.4
+Watermelon (Mexican style),35.4,0.5,8.8,0.2
+Beef (cooked) (Chinese style),290.9,23.6,0.0,13.9
+Tomato (Mexican style),21.3,0.9,3.9,0.2
+Carrot (Thai style),38.6,1.1,10.0,0.2
+Avocado (Japanese style),191.3,1.7,8.5,15.5
+Apple (Mexican style),50.8,0.4,13.4,0.2
+Pineapple (Chinese style),45.9,0.4,14.5,0.1
+Onion (Japanese style),39.3,1.1,10.7,0.1
+Chickpeas (Mexican style),195.5,9.3,24.9,2.8
+Grapes (Japanese style),79.7,0.8,15.7,0.2
+Oats (Mexican style),382.3,21.8,58.5,8.0
+Peas (Japanese style),78.3,4.7,15.9,0.4
+Tofu (Mexican style),74.8,8.3,2.1,4.8
+Mango (Chinese style),67.1,1.0,12.6,0.5
+Papaya (Indian style),44.3,0.4,9.4,0.3
+Egg (boiled) (Italian style),182.6,15.0,1.1,11.4
+Chickpeas (Indian style),188.1,9.3,32.4,2.5
+Strawberry (Italian style),32.9,0.8,9.0,0.4
+Mango (Thai style),57.5,0.7,14.1,0.5
+Grapes (Japanese style),68.1,0.8,20.6,0.2
+Chicken Breast (grilled) (Japanese style),152.0,25.0,0.0,4.2
+Pomegranate (Chinese style),82.8,1.7,16.4,1.1
+Tofu (Mexican style),90.0,7.7,2.1,4.9
+Pasta (boiled) (Italian style),149.2,4.3,27.1,1.2
+Fish (salmon) (Japanese style),200.9,19.0,0.0,13.6
+Pineapple (Italian style),59.4,0.4,10.6,0.1
+Watermelon (Italian style),29.9,0.8,8.9,0.2
+Chickpeas (Indian style),149.7,7.7,24.9,3.1
+Black Beans (Italian style),129.0,10.9,28.1,0.6
+Tomato (Japanese style),17.7,0.9,4.2,0.2
+Rajma (Kidney Beans) (Mexican style),151.1,11.6,19.6,0.6
+Chapati (Chinese style),138.7,3.7,21.6,2.8
+Papaya (Mexican style),49.8,0.5,11.1,0.3
+Broccoli (Thai style),37.6,3.3,5.9,0.4
+Dosa (Italian style),194.1,4.3,30.9,5.3
+Fish (salmon) (Thai style),212.5,19.8,0.0,13.5
+Wheat Flour (Japanese style),405.1,13.9,78.9,1.5
+Onion (Thai style),43.4,1.2,8.4,0.1
+Cauliflower (Indian style),23.2,2.4,5.4,0.3
+Chapati (Chinese style),125.6,3.4,19.3,3.4
+Rice (cooked) (Mexican style),132.8,2.4,31.7,0.3
+Avocado (Mexican style),187.0,1.7,10.7,16.7
+Papaya (Japanese style),46.5,0.5,9.0,0.3
+Grapes (Italian style),76.4,0.8,20.6,0.2
+Rajma (Kidney Beans) (Japanese style),132.0,7.4,23.3,0.5
+Grapes (Indian style),67.6,0.6,18.4,0.2
+Onion (Indian style),46.8,1.0,9.1,0.1
+Beef (cooked) (Japanese style),287.8,27.8,0.0,15.6
+Cauliflower (Indian style),29.0,2.3,4.8,0.3
+Barley (Indian style),393.4,14.4,83.4,2.7
+Dosa (Japanese style),157.1,4.1,24.6,5.4
+Blueberry (Italian style),63.4,0.9,11.8,0.3
+Pineapple (Indian style),48.2,0.6,15.1,0.1
+Quinoa (Chinese style),111.2,5.1,23.4,2.1
+Rajma (Kidney Beans) (Chinese style),125.6,7.2,25.8,0.5
+Pineapple (Indian style),54.8,0.5,12.3,0.1
+Tofu (Indian style),90.9,10.0,2.2,4.5
+Bread (white) (Thai style),267.9,8.9,51.8,3.0
+Barley (Mexican style),402.1,12.4,80.5,2.4
+Spinach (Indian style),24.8,3.6,3.3,0.4
+Guava (Indian style),74.7,3.1,14.3,1.0
+Rice (cooked) (Italian style),143.6,2.8,24.1,0.3
+Apple (Japanese style),61.9,0.3,15.8,0.2
+Tomato (Chinese style),21.0,1.1,3.7,0.2
+Cabbage (Japanese style),26.5,1.5,7.0,0.1
+Broccoli (Japanese style),33.9,3.1,7.8,0.4
+Tomato (Chinese style),20.6,1.1,4.6,0.2
+Guava (Italian style),75.3,2.9,16.5,1.2
+Dosa (Japanese style),198.4,4.5,24.1,4.9
+Kiwi (Mexican style),38.4,1.1,11.9,0.4
+Avocado (Thai style),152.9,1.9,10.6,17.9
+Beef (cooked) (Indian style),289.4,28.3,0.0,13.6
+Kiwi (Chinese style),37.6,1.3,8.4,0.4
+Noodles (Italian style),128.0,4.9,25.6,2.5
+Banana (Chinese style),87.0,1.5,24.6,0.4
+Spinach (Indian style),24.2,3.1,3.5,0.4
+Quinoa (Japanese style),132.8,3.7,17.5,2.0
+Chapati (Thai style),112.7,2.4,20.2,3.2
+Noodles (Chinese style),142.0,3.7,26.2,2.2
+Tofu (Thai style),72.6,8.9,2.0,5.2
+Black Beans (Italian style),135.3,10.1,19.4,0.5
+Guava (Indian style),73.8,2.9,12.9,1.2
+Quinoa (Thai style),135.8,3.7,19.6,1.9
+Papaya (Thai style),50.9,0.4,9.0,0.3
+Pineapple (Indian style),56.3,0.6,12.1,0.1
+Chicken Breast (grilled) (Chinese style),151.3,38.4,0.0,3.9
+Potato (Italian style),82.8,2.3,17.8,0.1
+Potato (Thai style),81.4,2.1,17.3,0.1
+Chickpeas (Mexican style),188.5,11.3,27.8,2.7
+Dosa (Chinese style),203.2,4.3,29.4,4.6
+Cabbage (Mexican style),23.0,1.3,7.1,0.1
+Onion (Japanese style),41.8,1.0,10.6,0.1
+Oats (Thai style),456.1,17.8,63.6,8.2
+Corn (Indian style),97.3,2.6,19.6,1.1
+Chapati (Mexican style),140.6,2.5,18.4,2.9
+Onion (Japanese style),39.9,1.0,10.5,0.1
+Spinach (Japanese style),22.2,2.5,4.1,0.4
+Pasta (boiled) (Mexican style),125.2,6.1,28.8,1.2
+Avocado (Italian style),148.9,2.6,8.0,16.3
+Kiwi (Indian style),37.3,1.4,8.3,0.5
+Fish (salmon) (Chinese style),225.8,25.0,0.0,12.5
+Apple (Italian style),60.1,0.3,16.4,0.2
+Chickpeas (Mexican style),184.4,8.2,31.5,2.5
+Mango (Chinese style),66.2,0.6,14.4,0.4
+Dosa (Mexican style),163.8,3.8,32.0,5.1
+Orange (Japanese style),44.3,0.8,10.2,0.1
+Pasta (boiled) (Indian style),149.6,5.3,27.9,1.1
+Chapati (Mexican style),122.9,3.8,21.2,3.0
+Paneer (Italian style),301.8,17.1,1.4,22.2
+Pomegranate (Thai style),83.7,2.1,19.7,1.4
+Papaya (Chinese style),49.3,0.5,11.2,0.3
+Barley (Mexican style),409.0,11.9,58.4,2.2
+Pineapple (Italian style),47.6,0.5,12.6,0.1
+Fish (salmon) (Indian style),231.7,18.3,0.0,14.9
+Quinoa (Indian style),137.0,4.3,24.8,2.1
+Pasta (boiled) (Thai style),118.1,4.7,20.4,1.1
+Chapati (Indian style),113.2,2.6,16.0,3.4
+Cabbage (Thai style),28.7,1.7,6.1,0.1
+Wheat Flour (Japanese style),397.6,12.0,90.8,1.7
+Egg (boiled) (Indian style),140.0,12.1,1.0,10.5
+Chapati (Italian style),113.5,2.7,17.8,2.8
+Quinoa (Chinese style),133.1,4.7,24.5,2.2
+Papaya (Thai style),50.3,0.4,11.2,0.3
+Beef (cooked) (Indian style),234.7,28.5,0.0,16.5
+Watermelon (Mexican style),32.8,0.7,7.8,0.2
+Cabbage (Japanese style),28.7,1.6,5.1,0.1
+Spinach (Thai style),26.4,3.2,3.0,0.4
+Wheat Flour (Italian style),406.6,13.4,69.2,1.7
+Barley (Indian style),382.7,14.5,59.4,2.4
+Carrot (Mexican style),47.4,1.2,8.9,0.2
+Broccoli (Japanese style),40.3,2.8,7.4,0.4
+Blueberry (Japanese style),58.5,0.8,16.6,0.3
+Blueberry (Japanese style),53.5,0.6,12.3,0.3
+Orange (Indian style),45.1,1.0,10.5,0.1
+Spinach (Chinese style),21.7,2.9,3.5,0.5
+Pomegranate (Mexican style),92.3,1.7,19.2,1.3
+Fish (salmon) (Italian style),229.4,24.4,0.0,14.2
+Mango (Mexican style),56.2,0.9,14.2,0.4
+Rajma (Kidney Beans) (Chinese style),128.6,11.3,21.5,0.5
+Barley (Japanese style),359.7,15.5,70.7,2.6
+Apple (Italian style),60.2,0.3,16.6,0.2
+Papaya (Japanese style),39.9,0.5,10.8,0.3
+Cauliflower (Thai style),23.3,1.6,5.3,0.3
+Oats (Italian style),453.5,15.6,74.2,7.8
+Apple (Italian style),46.8,0.3,11.3,0.2
+Avocado (Thai style),178.7,2.4,9.7,13.6
+Blueberry (Mexican style),62.9,0.7,16.8,0.4
+Cherry (Italian style),51.5,0.8,10.3,0.3
+Noodles (Mexican style),157.9,5.0,24.7,2.2
+Pasta (boiled) (Japanese style),121.5,4.1,29.6,1.3
+Peas (Indian style),73.2,6.3,13.4,0.4
+Onion (Thai style),39.2,1.3,10.3,0.1
+Broccoli (Indian style),31.3,2.4,6.4,0.4
+Dosa (Chinese style),153.5,4.0,29.2,5.4
+Kiwi (Indian style),40.8,1.2,11.0,0.4
+Oats (Italian style),465.3,16.7,58.8,7.6
+Peas (Chinese style),74.8,6.3,13.6,0.4
+Paneer (Japanese style),265.5,20.8,1.3,21.1
+Strawberry (Japanese style),32.3,0.6,9.2,0.3
+Apple (Italian style),61.4,0.4,13.5,0.2
+Lentils (Italian style),116.4,9.9,20.6,0.4
+Black Beans (Japanese style),122.4,7.7,23.7,0.5
+Onion (Italian style),40.0,1.0,9.2,0.1
+Rice (cooked) (Italian style),132.5,3.5,26.8,0.3
+Chickpeas (Mexican style),182.5,9.6,24.4,2.5
+Mango (Japanese style),61.4,1.0,15.9,0.4
+Kiwi (Indian style),47.0,1.4,10.8,0.4
+Barley (Mexican style),335.9,11.2,66.6,2.4
+Egg (boiled) (Italian style),144.0,13.0,1.2,10.9
+Rajma (Kidney Beans) (Mexican style),139.3,7.3,21.0,0.5
+Bread (white) (Mexican style),273.0,7.8,57.0,3.3
+Spinach (Thai style),23.1,2.7,3.2,0.4
+Cabbage (Italian style),29.4,1.1,6.6,0.1
+Onion (Japanese style),46.4,1.2,10.4,0.1
+Chickpeas (Chinese style),149.5,7.5,28.9,2.6
+Pasta (boiled) (Chinese style),133.5,4.9,24.8,1.0
+Quinoa (Mexican style),108.1,4.2,18.2,1.9
+Beef (cooked) (Indian style),246.6,20.9,0.0,14.3
+Kiwi (Mexican style),37.9,1.2,11.6,0.4
+Fish (salmon) (Mexican style),246.0,16.6,0.0,12.8
+Chickpeas (Mexican style),158.4,11.3,28.8,2.4
+Mango (Japanese style),61.3,0.6,14.1,0.4
+Quinoa (Mexican style),126.3,4.4,21.7,1.9
+Potato (Thai style),75.1,2.3,15.2,0.1
+Oats (Italian style),464.4,20.8,64.9,7.0
+Cherry (Thai style),53.9,1.2,9.9,0.3
+Tomato (Italian style),17.5,0.8,3.5,0.2
+Orange (Indian style),45.5,0.7,10.1,0.1
+Pineapple (Thai style),46.6,0.5,14.8,0.1
+Pomegranate (Chinese style),96.9,1.9,19.7,1.2
+Orange (Indian style),54.9,0.8,11.0,0.1
+Fish (salmon) (Chinese style),203.3,21.5,0.0,14.7
+Rajma (Kidney Beans) (Thai style),148.5,8.5,22.7,0.6
+Tofu (Thai style),73.4,10.1,1.8,4.7
+Broccoli (Chinese style),32.4,2.5,7.2,0.4
+Onion (Mexican style),47.7,1.3,10.0,0.1
+Tofu (Italian style),78.1,7.4,2.0,5.1
+Corn (Italian style),83.3,3.4,22.1,1.4
+Carrot (Thai style),38.2,0.8,8.2,0.2
+Tomato (Japanese style),21.3,1.0,4.7,0.2
+Strawberry (Japanese style),34.1,0.7,7.7,0.4
+Lentils (Mexican style),104.6,9.5,24.0,0.5
+Paneer (Mexican style),300.7,19.5,1.3,23.8
+Fish (salmon) (Mexican style),197.4,23.9,0.0,11.7
+Papaya (Thai style),46.9,0.5,9.0,0.3
+Blueberry (Japanese style),52.5,0.8,14.1,0.3
+Banana (Indian style),103.7,1.7,22.6,0.3
+Noodles (Japanese style),164.0,5.8,27.1,2.0
+Peas (Japanese style),81.6,5.2,15.4,0.5
+Kiwi (Italian style),41.1,1.0,11.0,0.4
+Paneer (Indian style),266.6,23.4,1.4,21.2
+Chickpeas (Indian style),193.3,9.7,22.1,2.8
+Grapes (Indian style),72.4,0.7,15.4,0.2
+Apple (Indian style),61.6,0.3,11.4,0.2
+Papaya (Chinese style),44.9,0.4,10.1,0.4
+Pasta (boiled) (Japanese style),133.5,4.5,28.2,1.3
+Black Beans (Indian style),122.0,10.2,22.9,0.5
+Cabbage (Italian style),28.3,1.6,5.4,0.1
+Barley (Italian style),417.6,11.8,84.3,2.3
+Spinach (Thai style),26.5,3.5,3.5,0.4
+Broccoli (Italian style),38.8,3.1,6.6,0.4
+Chickpeas (Italian style),169.4,10.7,22.3,2.8
+Carrot (Indian style),46.1,0.8,8.6,0.2
+Mango (Indian style),55.4,0.9,15.1,0.5
+Guava (Italian style),69.9,2.1,14.4,0.9
+Paneer (Japanese style),317.7,18.5,1.3,21.9
+Strawberry (Italian style),32.5,0.7,9.6,0.3
+Corn (Mexican style),99.1,3.4,21.2,1.3
+Watermelon (Thai style),29.6,0.6,7.7,0.2
+Chapati (Mexican style),125.4,3.2,15.3,2.8
+Chicken Breast (grilled) (Chinese style),182.2,36.4,0.0,3.5
+Avocado (Mexican style),188.0,2.2,9.8,14.0
+Dosa (Mexican style),163.2,3.3,26.8,5.3
+Cherry (Indian style),45.4,1.1,10.5,0.3
+Quinoa (Mexican style),128.1,5.1,23.4,1.9
+Mango (Indian style),56.8,0.8,12.7,0.4
+Tomato (Thai style),16.5,1.1,4.2,0.2
+Guava (Thai style),68.4,3.1,11.7,1.0
+Cabbage (Mexican style),24.7,1.4,5.6,0.1
+Grapes (Indian style),63.6,0.7,16.7,0.2
+Chapati (Thai style),142.7,2.7,16.9,3.5
+Pomegranate (Thai style),93.3,1.6,19.3,1.4
+Tomato (Mexican style),20.9,0.9,3.8,0.2
+Egg (boiled) (Chinese style),155.4,12.9,1.3,11.7
+Quinoa (Mexican style),142.9,4.7,23.1,1.8
+Noodles (Indian style),145.4,4.3,22.9,2.1
+Pasta (boiled) (Indian style),137.6,5.2,26.1,1.2
+Avocado (Thai style),144.4,2.0,10.2,15.9
+Rajma (Kidney Beans) (Japanese style),119.6,10.3,22.2,0.5
+Corn (Chinese style),95.7,3.7,18.5,1.4
+Onion (Mexican style),46.1,1.4,9.1,0.1
+Barley (Mexican style),382.1,15.5,59.5,2.1
+Guava (Chinese style),71.1,3.2,16.1,1.2
+Beef (cooked) (Thai style),249.2,23.6,0.0,14.3
+Noodles (Indian style),129.4,4.6,26.5,2.3
+Chapati (Thai style),112.2,3.2,21.2,3.1
+Watermelon (Japanese style),27.8,0.7,7.8,0.2
+Guava (Japanese style),72.1,2.2,16.6,1.1
+Spinach (Thai style),23.4,3.4,3.2,0.5
+Kiwi (Italian style),47.9,0.9,8.7,0.4
+Blueberry (Japanese style),61.1,0.7,15.8,0.3
+Pomegranate (Japanese style),91.4,1.4,15.4,1.3
+Oats (Thai style),370.8,20.3,54.7,6.5
+Quinoa (Chinese style),121.4,5.3,17.2,2.0
+Noodles (Thai style),161.0,4.1,25.0,2.2
+Chickpeas (Indian style),191.6,8.5,28.2,2.8
+Chicken Breast (grilled) (Mexican style),162.9,33.8,0.0,4.1
+Peas (Chinese style),95.7,6.5,13.8,0.5
+Pasta (boiled) (Thai style),135.7,4.1,23.5,1.2
+Blueberry (Chinese style),57.9,0.7,11.5,0.3
+Quinoa (Chinese style),129.0,3.8,24.2,2.1
+Blueberry (Thai style),64.2,0.8,15.5,0.3
+Black Beans (Indian style),154.1,9.0,24.6,0.5
+Pomegranate (Italian style),74.8,2.0,18.9,1.3
+Onion (Chinese style),45.6,1.3,7.2,0.1
+Kiwi (Italian style),40.6,1.3,8.5,0.4
+Noodles (Italian style),163.0,4.4,23.3,2.2
+Quinoa (Mexican style),127.7,4.4,20.4,2.1
+Carrot (Japanese style),44.3,1.1,10.0,0.2
+Cabbage (Italian style),22.8,1.3,6.6,0.1
+Wheat Flour (Chinese style),367.4,14.5,72.6,1.7
+Carrot (Thai style),43.1,1.1,11.7,0.2
+Chapati (Japanese style),132.8,3.2,17.8,3.0
+Strawberry (Mexican style),33.7,0.8,7.6,0.3
+Noodles (Thai style),137.3,4.3,23.1,2.0
+Corn (Japanese style),94.0,3.7,22.6,1.4
+Mango (Japanese style),62.9,0.8,15.4,0.4
+Orange (Chinese style),52.8,0.8,10.0,0.1
+Lentils (Mexican style),133.7,8.9,17.5,0.4
+Egg (boiled) (Italian style),185.7,11.5,1.0,12.8
+Egg (boiled) (Mexican style),171.2,13.6,1.3,10.7
+Cauliflower (Mexican style),25.1,2.3,4.6,0.3
+Spinach (Thai style),24.8,2.7,3.3,0.4
+Egg (boiled) (Indian style),178.5,13.2,1.2,11.5
+Strawberry (Indian style),37.9,0.9,9.0,0.3
+Chapati (Chinese style),115.3,3.7,16.3,3.1
+Paneer (Chinese style),302.1,15.1,1.3,24.2
+Grapes (Japanese style),67.2,0.8,19.4,0.2
+Quinoa (Chinese style),143.8,3.3,18.4,2.2
+Orange (Mexican style),47.6,1.0,10.2,0.1
+Lentils (Thai style),114.5,11.7,21.2,0.4
+Oats (Chinese style),424.6,18.5,58.8,7.8
+Cherry (Thai style),48.6,1.1,12.6,0.3
+Carrot (Thai style),40.3,0.9,8.5,0.2
+Pineapple (Italian style),54.1,0.4,11.5,0.1
+Peas (Mexican style),96.7,4.4,12.6,0.4
+Oats (Indian style),421.5,22.1,70.2,7.5
+Pineapple (Thai style),48.6,0.6,11.6,0.1
+Avocado (Mexican style),186.9,2.3,8.7,17.4
+Papaya (Italian style),50.3,0.5,10.6,0.3
+Lentils (Mexican style),110.1,8.6,22.0,0.4
+Noodles (Chinese style),135.0,5.0,23.9,2.2
+Oats (Mexican style),384.2,20.3,68.2,6.9
+Pasta (boiled) (Thai style),133.0,4.6,21.9,1.1
+Noodles (Chinese style),128.6,4.9,27.4,2.3
+Papaya (Chinese style),44.1,0.6,11.4,0.3
+Broccoli (Japanese style),34.5,3.6,6.6,0.4
+Oats (Japanese style),456.4,19.1,70.3,7.6
+Mango (Chinese style),64.3,0.9,16.9,0.4
+Lentils (Indian style),125.2,11.1,22.6,0.4
+Chapati (Chinese style),120.8,2.8,18.3,3.1
+Rice (cooked) (Thai style),125.2,2.8,28.4,0.3
+Tomato (Thai style),18.6,1.1,3.6,0.2
+Potato (Indian style),81.1,2.3,18.4,0.1
+Spinach (Thai style),26.5,3.4,2.9,0.4
+Watermelon (Chinese style),32.1,0.7,9.1,0.2
+Bread (white) (Italian style),316.8,10.2,51.2,3.5
+Avocado (Japanese style),186.0,2.2,8.5,15.9
+Pineapple (Thai style),57.4,0.6,13.3,0.1
+Noodles (Chinese style),131.9,4.7,27.9,1.9
+Papaya (Chinese style),50.5,0.6,13.0,0.3
+Dosa (Mexican style),179.7,3.6,26.8,5.5
+Corn (Italian style),80.7,2.8,16.4,1.4
+Lentils (Indian style),131.0,9.2,21.0,0.4
+Apple (Mexican style),49.3,0.3,14.6,0.2
+Black Beans (Italian style),157.8,10.4,22.8,0.6
+Chapati (Japanese style),131.3,2.6,20.8,2.7
+Rajma (Kidney Beans) (Thai style),133.1,7.3,20.6,0.5
+Orange (Indian style),51.9,1.0,13.9,0.1
+Chicken Breast (grilled) (Italian style),176.9,30.2,0.0,3.7
+Onion (Indian style),39.7,1.1,10.0,0.1
+Pineapple (Japanese style),59.2,0.6,12.2,0.1
+Rice (cooked) (Japanese style),136.0,3.1,23.8,0.3
+Spinach (Indian style),26.1,3.5,4.2,0.4
+Chicken Breast (grilled) (Indian style),152.8,31.4,0.0,4.0
+Paneer (Chinese style),281.5,14.7,1.3,21.3
+Wheat Flour (Mexican style),409.8,14.1,75.6,1.6
+Pomegranate (Japanese style),82.0,1.8,16.3,1.1
+Noodles (Chinese style),132.6,4.1,20.3,2.0
+Guava (Indian style),71.5,3.2,13.9,1.0
+Cauliflower (Japanese style),28.9,1.9,4.7,0.3
+Spinach (Japanese style),24.8,2.7,4.3,0.4
+Potato (Indian style),70.4,1.9,15.9,0.1
+Corn (Mexican style),100.7,2.8,21.1,1.3
+Black Beans (Thai style),145.0,10.7,25.2,0.6
+Broccoli (Japanese style),31.6,2.5,7.1,0.4
+Fish (salmon) (Chinese style),204.1,25.4,0.0,13.6
+Orange (Indian style),42.4,1.0,13.8,0.1
+Egg (boiled) (Thai style),172.9,14.3,0.9,12.9
+Rice (cooked) (Chinese style),152.4,2.5,32.7,0.3
+Corn (Mexican style),89.5,3.5,17.5,1.1
+Chickpeas (Italian style),183.1,9.3,32.0,2.8
+Tomato (Mexican style),20.0,1.0,4.5,0.2
+Peas (Mexican style),94.4,6.9,16.6,0.4
+Chicken Breast (grilled) (Italian style),153.8,29.5,0.0,3.9
+Spinach (Italian style),23.0,2.8,4.2,0.4
+Tomato (Mexican style),18.4,0.9,4.4,0.2
+Corn (Thai style),83.8,2.8,22.3,1.3
+Blueberry (Indian style),58.0,0.8,12.0,0.3
+Lentils (Indian style),108.7,8.5,23.3,0.4
+Chapati (Chinese style),120.7,2.4,17.2,3.0
+Egg (boiled) (Thai style),176.5,16.8,1.3,12.1
+Fish (salmon) (Italian style),226.0,21.6,0.0,14.4
+Black Beans (Japanese style),128.7,9.5,22.5,0.6
+Avocado (Italian style),189.4,2.2,9.5,15.2
+Chicken Breast (grilled) (Indian style),175.5,28.6,0.0,3.8
+Beef (cooked) (Mexican style),267.4,29.6,0.0,17.1
+Wheat Flour (Indian style),392.7,12.1,70.2,1.6
+Pasta (boiled) (Thai style),156.3,5.5,20.1,1.0
+Spinach (Japanese style),24.8,2.4,4.2,0.4
+Banana (Japanese style),104.7,1.4,25.0,0.3
+Fish (salmon) (Japanese style),244.8,16.1,0.0,12.5
+Pasta (boiled) (Thai style),144.3,4.7,25.6,1.1
+Pasta (boiled) (Japanese style),147.8,4.2,22.3,1.1
+Papaya (Chinese style),40.5,0.4,12.9,0.3
+Lentils (Indian style),135.4,10.7,21.0,0.4
+Beef (cooked) (Japanese style),250.2,21.8,0.0,17.7
+Broccoli (Japanese style),40.7,3.5,7.2,0.4
+Watermelon (Indian style),32.5,0.7,7.4,0.2
+Black Beans (Italian style),124.2,10.6,25.4,0.5
+Avocado (Japanese style),153.7,2.0,9.6,14.8
+Papaya (Mexican style),42.5,0.5,9.8,0.3
+Bread (white) (Italian style),279.8,7.4,44.7,3.0
+Spinach (Thai style),23.3,3.6,3.5,0.4
+Pasta (boiled) (Chinese style),128.3,6.3,23.4,1.1
+Avocado (Thai style),146.5,1.9,8.3,15.8
+Chickpeas (Thai style),180.4,8.0,26.2,3.1
+Wheat Flour (Thai style),342.9,15.9,86.3,1.5
+Fish (salmon) (Japanese style),220.4,25.9,0.0,12.8
+Banana (Thai style),101.9,1.3,28.3,0.3
+Orange (Japanese style),51.9,0.8,11.8,0.1
+Apple (Chinese style),51.9,0.3,14.7,0.2
+Oats (Italian style),438.9,20.7,77.9,7.3
+Pineapple (Thai style),53.5,0.6,14.9,0.1
+Carrot (Thai style),38.9,0.8,9.0,0.2
+Barley (Chinese style),381.5,11.9,73.5,2.3
+Avocado (Thai style),168.7,1.6,10.8,14.6
+Strawberry (Japanese style),32.4,0.6,7.8,0.3
+Watermelon (Italian style),34.9,0.8,6.9,0.2
+Tofu (Chinese style),79.5,9.8,2.0,5.3
+Apple (Mexican style),51.9,0.4,13.3,0.2
+Egg (boiled) (Indian style),147.9,13.6,1.1,12.2
+Strawberry (Indian style),33.6,0.8,9.6,0.3
+Tomato (Chinese style),17.4,1.1,3.5,0.2
+Fish (salmon) (Mexican style),240.1,19.2,0.0,14.4
+Tofu (Japanese style),77.5,8.3,1.5,5.1
+Chapati (Japanese style),112.2,2.7,21.6,3.4
+Cabbage (Japanese style),28.7,1.5,6.1,0.1
+Banana (Indian style),107.7,1.6,28.5,0.3
+Cauliflower (Indian style),25.8,2.1,4.1,0.4
+Watermelon (Japanese style),33.8,0.7,8.9,0.2
+Fish (salmon) (Indian style),233.2,19.9,0.0,14.4
+Pomegranate (Indian style),80.7,1.9,21.1,1.3
+Cauliflower (Japanese style),27.8,2.0,4.9,0.3
+Potato (Chinese style),82.6,2.5,16.9,0.1
+Potato (Mexican style),76.3,2.3,15.6,0.1
+Mango (Thai style),64.7,1.0,16.9,0.4
+Spinach (Indian style),21.2,2.5,4.3,0.4
+Watermelon (Mexican style),27.2,0.5,7.2,0.2
+Orange (Japanese style),47.5,0.8,11.8,0.1
+Orange (Indian style),49.9,1.0,12.0,0.1
+Oats (Indian style),461.3,18.8,66.0,8.1
+Cabbage (Indian style),28.8,1.7,5.2,0.1
+Chicken Breast (grilled) (Chinese style),155.3,38.4,0.0,3.9
+Barley (Thai style),346.4,12.8,73.0,2.6
+Onion (Mexican style),44.3,1.1,9.6,0.1
+Noodles (Italian style),154.1,4.9,25.9,2.5
+Cabbage (Indian style),28.6,1.6,6.4,0.1
+Orange (Indian style),50.8,1.0,13.5,0.1
+Tofu (Indian style),82.0,7.1,1.9,5.3
+Lentils (Chinese style),121.9,7.8,19.4,0.4
+Quinoa (Chinese style),115.7,4.5,23.1,2.1
+Grapes (Chinese style),70.3,0.8,14.5,0.2
+Chickpeas (Chinese style),160.9,8.2,31.5,2.6
+Tofu (Chinese style),70.1,9.8,1.9,5.4
+Banana (Chinese style),87.2,1.7,27.7,0.3
+Avocado (Indian style),175.1,1.8,8.6,14.2
+Tomato (Thai style),17.3,0.9,4.7,0.2
+Broccoli (Thai style),32.7,3.4,7.6,0.4
+Beef (cooked) (Chinese style),285.0,22.5,0.0,16.9
+Mango (Italian style),66.9,0.7,14.8,0.4
+Broccoli (Mexican style),32.2,3.6,6.7,0.4
+Corn (Thai style),85.6,2.9,15.5,1.3
+Noodles (Mexican style),131.7,5.6,21.1,2.4
+Quinoa (Chinese style),129.7,4.1,22.6,1.8
+Pineapple (Japanese style),46.4,0.6,10.6,0.1
+Onion (Mexican style),36.1,1.1,10.8,0.1
+Bread (white) (Thai style),270.8,11.2,48.2,3.4
+Egg (boiled) (Chinese style),148.4,13.9,1.2,12.0
+Tomato (Chinese style),18.4,1.0,4.7,0.2
+Pomegranate (Mexican style),89.6,2.0,16.2,1.2
+Avocado (Japanese style),159.8,1.7,8.6,16.8
+Pasta (boiled) (Mexican style),129.4,5.8,20.2,1.2
+Pomegranate (Mexican style),79.5,1.7,16.2,1.4
+Onion (Indian style),37.1,1.4,8.1,0.1
+Pineapple (Thai style),46.7,0.5,15.5,0.1
+Cauliflower (Chinese style),27.4,1.6,5.9,0.4
+Mango (Indian style),60.8,0.9,17.4,0.4
+Quinoa (Chinese style),122.7,3.9,19.6,1.9
+Peas (Thai style),84.0,5.3,14.1,0.4
+Blueberry (Chinese style),54.1,0.8,15.5,0.3
+Cauliflower (Thai style),23.8,2.4,4.5,0.4
+Pomegranate (Indian style),87.9,1.7,16.3,1.3
+Fish (salmon) (Mexican style),232.8,16.6,0.0,15.6
+Pomegranate (Chinese style),77.4,1.6,16.4,1.4
+Watermelon (Italian style),31.9,0.6,7.6,0.2
+Banana (Thai style),93.0,1.1,23.1,0.3
+Potato (Indian style),83.9,1.7,15.6,0.1
+Watermelon (Thai style),31.3,0.5,6.9,0.2
+Black Beans (Italian style),128.5,11.6,19.3,0.5
+Cabbage (Chinese style),23.4,1.6,7.1,0.1
+Onion (Indian style),46.3,0.9,9.9,0.1
+Chickpeas (Mexican style),156.4,8.8,29.0,3.1
+Spinach (Mexican style),23.1,2.5,3.7,0.4
+Barley (Italian style),421.7,13.1,58.5,2.7
+Blueberry (Italian style),62.0,0.8,11.3,0.3
+Papaya (Japanese style),45.6,0.6,12.4,0.3
+Chapati (Chinese style),142.0,2.6,14.6,2.9
+Rice (cooked) (Italian style),150.6,2.8,24.0,0.3
+Cauliflower (Indian style),26.1,2.3,5.3,0.3
+Strawberry (Thai style),31.6,0.6,9.5,0.3
+Cauliflower (Italian style),27.9,2.1,4.4,0.3
+Papaya (Mexican style),41.0,0.4,9.9,0.3
+Tomato (Italian style),20.4,1.2,3.6,0.2
+Chapati (Thai style),135.2,3.2,15.0,3.3
+Carrot (Indian style),43.5,1.1,9.6,0.2
+Dosa (Indian style),187.8,4.3,30.2,5.2
+Onion (Chinese style),46.4,1.2,8.8,0.1
+Dosa (Indian style),179.0,4.8,30.7,4.7
+Carrot (Indian style),48.5,0.9,11.5,0.2
+Blueberry (Mexican style),60.1,0.6,12.8,0.3
+Chapati (Japanese style),113.4,3.6,15.4,3.0
+Spinach (Indian style),26.7,3.3,3.4,0.4
+Pasta (boiled) (Indian style),129.7,4.6,25.2,1.3
+Kiwi (Thai style),48.9,1.4,12.0,0.4
+Orange (Italian style),43.7,0.7,9.6,0.1
+Kiwi (Chinese style),46.5,1.2,10.2,0.4
+Beef (cooked) (Indian style),275.7,21.8,0.0,14.5
+Papaya (Japanese style),44.3,0.4,11.0,0.3
+Strawberry (Mexican style),39.3,0.7,9.4,0.3
+Paneer (Mexican style),313.2,19.5,1.1,23.8
+Potato (Japanese style),89.6,2.4,17.4,0.1
+Rajma (Kidney Beans) (Mexican style),150.0,8.5,22.8,0.5
+Beef (cooked) (Thai style),242.8,33.6,0.0,17.0
+Dosa (Indian style),156.0,4.3,32.5,4.9
+Guava (Indian style),67.3,3.0,12.0,1.1
+Onion (Indian style),45.0,1.1,8.4,0.1
+Black Beans (Mexican style),128.8,9.8,20.5,0.5
+Chapati (Japanese style),116.9,2.7,21.5,2.7
+Cauliflower (Italian style),24.8,1.6,5.5,0.3
+Oats (Thai style),392.1,13.9,59.7,7.4
+Cauliflower (Thai style),26.2,2.3,4.6,0.3
+Avocado (Italian style),178.2,1.7,7.9,13.6
+Pomegranate (Italian style),89.5,1.9,16.7,1.2
+Black Beans (Indian style),137.6,8.8,21.0,0.6
+Tofu (Mexican style),69.9,8.1,1.6,5.0
+Cherry (Japanese style),54.5,1.0,11.5,0.3
+Papaya (Thai style),43.4,0.4,12.2,0.3
+Dosa (Japanese style),184.4,3.5,26.7,6.0
+Cauliflower (Italian style),27.5,2.4,5.5,0.4
+Mango (Chinese style),68.0,0.7,15.6,0.4
+Dosa (Mexican style),202.2,5.0,24.1,4.9
+Noodles (Japanese style),158.9,4.7,22.1,2.4
+Orange (Mexican style),52.6,1.0,14.3,0.1
+Dosa (Thai style),188.7,4.4,24.6,4.6
+Peas (Japanese style),85.8,6.3,12.6,0.4
+Bread (white) (Japanese style),267.4,7.7,41.7,3.6
+Lentils (Japanese style),124.7,11.3,19.2,0.4
+Fish (salmon) (Indian style),222.2,18.2,0.0,12.8
+Bread (white) (Mexican style),261.3,8.6,39.5,3.3
+Quinoa (Indian style),136.1,4.0,24.3,1.9
+Onion (Italian style),40.9,1.0,7.9,0.1
+Cherry (Mexican style),59.0,1.1,12.7,0.3
+Apple (Indian style),50.4,0.4,11.2,0.2
+Potato (Thai style),82.4,2.1,17.1,0.1
+Pomegranate (Chinese style),90.3,2.1,22.7,1.2
+Tomato (Thai style),20.2,0.7,3.8,0.2
+Lentils (Thai style),131.3,8.2,19.9,0.5
+Egg (boiled) (Indian style),158.8,13.0,1.0,12.6
+Corn (Indian style),96.1,2.7,18.9,1.3
+Chicken Breast (grilled) (Italian style),165.3,27.2,0.0,4.2
+Potato (Thai style),88.0,1.8,15.0,0.1
+Chickpeas (Chinese style),189.1,9.8,31.0,2.9
+Pineapple (Italian style),47.4,0.5,13.2,0.1
+Kiwi (Chinese style),43.3,1.4,8.4,0.4
+Kiwi (Chinese style),39.6,1.2,9.4,0.4
+Pomegranate (Japanese style),90.6,1.7,18.9,1.2
+Chicken Breast (grilled) (Italian style),164.8,35.9,0.0,3.9
+Grapes (Mexican style),77.8,0.8,15.7,0.2
+Cauliflower (Chinese style),23.5,2.1,5.1,0.3
+Pomegranate (Chinese style),82.8,1.9,18.9,1.1
+Fish (salmon) (Thai style),201.5,21.8,0.0,12.7
+Carrot (Mexican style),38.3,0.7,10.9,0.2
+Paneer (Japanese style),244.6,18.5,1.3,24.1
+Barley (Chinese style),342.0,13.2,70.9,2.2
+Noodles (Italian style),163.0,5.6,24.6,2.1
+Noodles (Japanese style),144.1,5.6,24.4,2.5
+Blueberry (Indian style),63.0,0.8,14.8,0.4
+Tomato (Thai style),19.5,0.8,4.7,0.2
+Dosa (Mexican style),156.5,5.1,30.9,4.9
+Avocado (Mexican style),147.2,1.8,9.7,16.7
+Avocado (Japanese style),167.9,2.1,10.6,15.4
+Avocado (Thai style),177.3,1.7,10.1,14.1
+Bread (white) (Thai style),290.0,9.6,54.8,3.6
+Egg (boiled) (Italian style),180.8,15.2,1.2,10.0
+Orange (Thai style),42.7,1.2,14.1,0.1
+Pomegranate (Mexican style),75.8,1.7,19.3,1.4
+Tofu (Japanese style),81.5,10.2,1.6,5.5
+Quinoa (Indian style),111.6,4.9,19.8,2.1
+Broccoli (Chinese style),35.8,3.3,8.4,0.5
+Barley (Japanese style),384.5,9.9,64.4,2.2
+Cherry (Thai style),57.3,1.2,10.8,0.3
+Watermelon (Chinese style),33.9,0.5,7.7,0.2
+Broccoli (Indian style),33.5,2.7,6.8,0.5
+Grapes (Indian style),73.8,0.6,19.5,0.2
+Chickpeas (Japanese style),193.1,9.0,31.8,3.0
+Potato (Indian style),85.7,2.3,16.3,0.1
+Grapes (Indian style),80.5,0.6,17.7,0.2
+Cauliflower (Indian style),22.7,2.2,5.0,0.3
+Blueberry (Chinese style),54.0,0.9,12.8,0.3
+Peas (Japanese style),85.4,6.4,14.4,0.4
+Papaya (Indian style),48.8,0.5,10.3,0.3
+Potato (Mexican style),90.0,2.0,15.8,0.1
+Strawberry (Italian style),32.0,0.6,6.5,0.3
+Fish (salmon) (Mexican style),242.4,20.4,0.0,15.1
+Papaya (Japanese style),49.9,0.6,9.7,0.3
+Strawberry (Thai style),30.4,0.7,7.2,0.3
+Cauliflower (Indian style),25.2,2.2,5.7,0.4
+Tomato (Thai style),20.7,1.1,4.6,0.2
+Tofu (Mexican style),69.9,7.1,2.0,4.3
+Beef (cooked) (Chinese style),271.0,25.1,0.0,13.8
+Dosa (Italian style),199.5,4.2,33.6,5.4
+Corn (Thai style),101.6,4.0,18.4,1.2
+Peas (Indian style),96.6,7.0,14.6,0.4
+Onion (Thai style),37.7,1.2,9.0,0.1
+Cauliflower (Thai style),27.9,1.7,4.5,0.3
+Noodles (Japanese style),162.4,5.1,23.7,2.5
+Spinach (Japanese style),21.5,2.6,4.1,0.4
+Grapes (Thai style),64.7,0.9,21.1,0.2
+Spinach (Thai style),22.0,3.4,3.9,0.4
+Kiwi (Indian style),41.4,1.1,8.9,0.5
+Strawberry (Chinese style),38.9,0.6,9.1,0.3
+Cherry (Thai style),49.5,0.9,10.4,0.3
+Quinoa (Japanese style),139.3,4.4,20.8,2.2
+Strawberry (Mexican style),37.0,0.8,9.3,0.3
+Avocado (Thai style),176.0,2.2,8.7,15.7
+Tofu (Italian style),75.9,9.3,2.2,4.4
+Strawberry (Chinese style),35.3,0.9,9.4,0.3
+Broccoli (Indian style),32.6,3.4,7.8,0.5
+Strawberry (Chinese style),32.1,0.8,8.0,0.3
+Orange (Japanese style),45.8,1.1,14.4,0.1
+Beef (cooked) (Thai style),298.4,25.6,0.0,15.0
+Apple (Thai style),50.4,0.4,15.4,0.2
+Onion (Indian style),40.8,0.9,8.7,0.1
+Pasta (boiled) (Indian style),136.2,4.7,24.3,1.2
+Carrot (Indian style),42.9,0.8,10.9,0.2
+Papaya (Chinese style),47.5,0.5,9.3,0.4
+Oats (Thai style),361.5,14.5,68.9,8.2
+Blueberry (Italian style),63.6,0.7,13.0,0.3
+Rice (cooked) (Chinese style),155.1,2.6,32.2,0.3
+Pomegranate (Indian style),83.1,2.2,21.7,1.1
+Onion (Mexican style),43.3,0.9,9.6,0.1
+Lentils (Thai style),137.4,10.8,18.1,0.4
+Avocado (Japanese style),173.1,1.9,7.4,15.8
+Fish (salmon) (Thai style),234.7,19.0,0.0,14.5
+Banana (Mexican style),91.8,1.3,26.8,0.3
+Pomegranate (Italian style),92.7,1.8,21.7,1.1
+Papaya (Thai style),41.2,0.4,11.7,0.3
+Cabbage (Japanese style),23.9,1.6,6.4,0.1
+Avocado (Thai style),155.4,1.6,8.2,15.4
+Lentils (Japanese style),130.0,11.3,20.6,0.4
+Bread (white) (Mexican style),255.5,10.0,50.7,3.1
+Quinoa (Thai style),114.2,3.9,18.9,2.3
+Strawberry (Indian style),30.9,0.8,9.2,0.3
+Peas (Mexican style),76.5,5.4,16.0,0.4
+Chickpeas (Thai style),166.9,10.7,24.2,2.5
+Watermelon (Indian style),32.6,0.5,7.2,0.2
+Quinoa (Thai style),138.5,3.5,22.0,2.3
+Rajma (Kidney Beans) (Japanese style),135.2,7.6,17.6,0.5
+Kiwi (Japanese style),40.7,1.3,11.0,0.4
+Carrot (Thai style),47.9,0.8,10.1,0.2
+Quinoa (Chinese style),133.1,4.6,21.0,1.9
+Mango (Thai style),69.2,0.9,15.0,0.4
+Strawberry (Italian style),35.0,0.7,9.2,0.3
+Tomato (Japanese style),19.1,0.7,4.1,0.2
+Grapes (Italian style),63.5,0.7,21.6,0.2
+Banana (Thai style),112.9,1.1,27.1,0.3
+Cabbage (Chinese style),24.4,1.5,6.2,0.1
+Quinoa (Indian style),142.7,4.9,20.0,2.2
+Apple (Japanese style),60.3,0.4,15.8,0.2
+Carrot (Thai style),44.4,0.8,11.6,0.2
+Fish (salmon) (Indian style),224.8,19.9,0.0,14.1
+Apple (Chinese style),50.4,0.4,15.8,0.2
+Pomegranate (Japanese style),78.2,1.7,18.7,1.4
+Oats (Chinese style),427.3,17.4,67.2,8.2
+Noodles (Japanese style),140.9,5.1,20.2,1.9
+Chapati (Chinese style),124.4,3.1,15.9,3.4
+Lentils (Thai style),136.6,8.5,20.0,0.4
+Carrot (Italian style),40.0,1.1,10.3,0.2
+Onion (Italian style),46.7,1.0,10.0,0.1
+Paneer (Indian style),239.9,18.1,1.0,24.1
+Fish (salmon) (Italian style),211.3,23.8,0.0,13.4
+Watermelon (Indian style),29.8,0.7,8.6,0.2
+Broccoli (Japanese style),38.9,3.4,6.1,0.4
+Egg (boiled) (Indian style),151.6,13.3,1.3,12.2
+Avocado (Japanese style),175.6,2.3,7.6,15.1
+Fish (salmon) (Italian style),204.3,21.3,0.0,15.2
+Tomato (Chinese style),19.7,0.7,3.8,0.2
+Pineapple (Thai style),53.8,0.4,13.7,0.1
+Carrot (Thai style),40.8,1.0,9.4,0.2
+Chickpeas (Indian style),168.3,8.1,26.0,3.0
+Oats (Mexican style),417.8,18.8,59.7,7.3
+Cherry (Indian style),48.8,0.9,11.5,0.3
+Barley (Japanese style),369.1,13.9,73.7,2.5
+Tofu (Mexican style),75.7,9.4,2.1,5.2
+Cauliflower (Chinese style),29.0,1.9,6.0,0.4
+Cauliflower (Thai style),24.0,2.1,4.1,0.3
+Fish (salmon) (Thai style),204.7,18.0,0.0,13.4
+Avocado (Italian style),181.0,2.0,9.6,15.4
+Blueberry (Thai style),53.7,0.6,11.8,0.3
+Potato (Japanese style),72.0,1.8,19.4,0.1
+Grapes (Thai style),77.9,0.8,18.6,0.2
+Kiwi (Mexican style),37.7,1.3,9.6,0.4
+Potato (Italian style),76.2,2.2,18.1,0.1
+Chicken Breast (grilled) (Mexican style),149.3,33.1,0.0,4.0
+Tomato (Italian style),16.8,1.2,4.7,0.2
+Grapes (Italian style),62.9,0.6,16.2,0.2
+Blueberry (Indian style),58.7,0.7,16.1,0.3
+Strawberry (Italian style),35.8,0.6,8.8,0.4
+Watermelon (Chinese style),35.5,0.7,7.5,0.2
+Beef (cooked) (Italian style),299.4,33.2,0.0,15.6
+Paneer (Mexican style),264.0,21.3,1.2,19.1
+Rice (cooked) (Thai style),133.7,2.3,24.8,0.3
+Lentils (Indian style),137.0,10.7,16.0,0.4
+Spinach (Japanese style),24.5,2.4,3.7,0.4
+Corn (Thai style),102.5,3.0,21.8,1.3
+Bread (white) (Chinese style),295.1,8.0,43.1,3.7
+Chicken Breast (grilled) (Indian style),157.1,34.7,0.0,4.0
+Rajma (Kidney Beans) (Italian style),140.2,11.7,24.9,0.5
+Apple (Thai style),52.4,0.3,15.8,0.2
+Cherry (Indian style),46.8,1.2,9.6,0.3
+Black Beans (Indian style),148.3,7.4,22.0,0.6
+Carrot (Italian style),40.0,0.7,10.7,0.2
+Rice (cooked) (Chinese style),155.8,3.3,32.2,0.3
+Wheat Flour (Thai style),342.0,11.7,83.0,1.6
+Egg (boiled) (Mexican style),175.5,16.4,1.0,11.6
+Chapati (Indian style),117.1,3.8,20.8,2.7
+Orange (Chinese style),51.5,0.7,10.5,0.1
+Orange (Indian style),48.9,0.9,11.5,0.1
+Barley (Thai style),416.4,14.1,82.9,2.1
+Kiwi (Italian style),48.2,1.0,11.4,0.4
+Rajma (Kidney Beans) (Italian style),150.7,9.9,20.4,0.5
+Pomegranate (Japanese style),93.4,1.5,16.6,1.2
+Guava (Thai style),77.7,2.3,15.3,1.0
+Barley (Mexican style),365.8,11.7,59.8,2.4
+Orange (Italian style),53.1,0.9,11.1,0.1
+Banana (Japanese style),87.4,1.3,22.4,0.3
+Mango (Thai style),55.4,1.0,15.1,0.5
+Carrot (Mexican style),37.0,1.1,8.9,0.2
+Cherry (Italian style),58.7,1.2,13.4,0.3
+Broccoli (Indian style),31.8,2.6,5.8,0.4
+Kiwi (Japanese style),37.2,1.3,9.1,0.4
+Avocado (Japanese style),151.6,2.3,10.2,13.7
+Kiwi (Mexican style),46.0,1.3,8.1,0.5
+Barley (Indian style),389.4,12.0,59.5,2.2
+Kiwi (Italian style),45.1,1.3,9.6,0.5
+Tofu (Indian style),78.7,8.9,1.7,4.9
+Spinach (Chinese style),26.2,3.1,3.3,0.4
+Pineapple (Thai style),57.9,0.4,10.7,0.1
+Chickpeas (Japanese style),194.9,7.5,29.7,2.9
+Broccoli (Italian style),31.8,3.5,8.3,0.4
+Chapati (Indian style),142.2,3.3,21.3,3.1
+Noodles (Italian style),144.8,5.3,27.1,2.1
+Papaya (Japanese style),42.7,0.5,9.4,0.3
+Banana (Indian style),88.7,1.6,25.2,0.3
+Grapes (Mexican style),80.9,0.8,15.3,0.2
+Blueberry (Mexican style),67.6,0.8,14.2,0.3
+Corn (Italian style),80.1,3.0,15.5,1.3
+Potato (Chinese style),84.4,2.4,15.8,0.1
+Corn (Mexican style),96.6,3.7,19.8,1.2
+Oats (Italian style),385.1,18.1,70.3,7.3
+Cherry (Thai style),48.3,1.1,13.2,0.3
+Kiwi (Japanese style),47.9,1.4,8.6,0.5
+Peas (Japanese style),77.2,6.1,16.7,0.4
+Black Beans (Japanese style),138.4,9.2,22.6,0.5
+Chicken Breast (grilled) (Thai style),192.8,29.1,0.0,4.2
+Broccoli (Thai style),36.4,3.3,7.8,0.4
+Peas (Chinese style),96.7,4.6,12.5,0.5
+Blueberry (Indian style),56.6,0.6,14.8,0.3
+Lentils (Indian style),106.9,10.1,18.1,0.4
+Spinach (Italian style),24.5,3.6,3.1,0.4
+Paneer (Mexican style),281.1,20.2,1.2,21.7
+Paneer (Indian style),253.0,19.2,1.1,21.7
+Potato (Mexican style),71.5,1.7,15.4,0.1
+Cabbage (Italian style),29.5,1.2,5.5,0.1
+Pasta (boiled) (Italian style),133.9,4.6,24.4,1.3
+Peas (Thai style),80.0,6.4,15.2,0.4
+Avocado (Mexican style),150.9,1.9,9.1,17.6
+Spinach (Mexican style),22.7,2.6,2.9,0.4
+Spinach (Japanese style),23.7,2.7,3.2,0.5
+Egg (boiled) (Chinese style),155.1,11.9,1.3,12.2
+Chicken Breast (grilled) (Indian style),181.7,33.2,0.0,3.6
+Watermelon (Indian style),31.7,0.7,7.2,0.2
+Carrot (Indian style),41.8,1.0,8.2,0.2
+Spinach (Chinese style),21.7,3.3,3.6,0.4
+Kiwi (Mexican style),37.6,1.2,8.5,0.5
+Peas (Italian style),74.9,6.2,14.1,0.4
+Guava (Chinese style),75.5,2.7,13.3,1.1
+Strawberry (Mexican style),38.6,0.6,9.3,0.3
+Cabbage (Indian style),23.1,1.6,6.5,0.1
+Spinach (Japanese style),22.6,2.8,3.6,0.5
+Cauliflower (Indian style),26.8,2.3,5.3,0.3
+Orange (Mexican style),44.5,0.7,13.7,0.1
+Banana (Thai style),99.6,1.4,31.0,0.4
+Bread (white) (Italian style),310.5,8.1,41.3,3.0
+Noodles (Mexican style),145.1,4.1,27.4,2.2
+Lentils (Japanese style),136.4,7.3,23.0,0.4
+Potato (Mexican style),88.4,1.6,14.0,0.1
+Strawberry (Indian style),30.8,0.7,7.8,0.3
+Tofu (Chinese style),69.3,10.1,2.2,5.3
+Broccoli (Thai style),31.4,2.7,6.3,0.4
+Blueberry (Japanese style),66.6,0.9,14.1,0.3
+Egg (boiled) (Chinese style),155.8,13.7,1.1,12.3
+Grapes (Chinese style),68.5,0.8,15.5,0.2
+Wheat Flour (Italian style),361.0,10.6,79.8,1.7
+Apple (Mexican style),57.6,0.3,11.8,0.2
+Black Beans (Indian style),127.8,9.8,26.6,0.5
+Noodles (Thai style),137.9,4.8,26.5,2.1
+Quinoa (Japanese style),141.1,3.8,17.1,2.0
+Beef (cooked) (Chinese style),293.1,20.8,0.0,13.5
+Orange (Italian style),47.9,1.0,10.8,0.1
+Onion (Italian style),46.7,1.2,9.0,0.1
+Tomato (Japanese style),17.4,0.9,3.9,0.2
+Pomegranate (Italian style),96.3,1.8,16.7,1.4
+Papaya (Chinese style),46.7,0.5,10.8,0.3
+Rajma (Kidney Beans) (Mexican style),119.2,9.1,19.9,0.5
+Pasta (boiled) (Mexican style),152.2,4.6,27.9,1.2
+Kiwi (Mexican style),43.7,1.1,8.9,0.4
+Beef (cooked) (Italian style),227.2,28.8,0.0,15.5
+Avocado (Thai style),159.0,1.8,9.4,17.4
+Wheat Flour (Italian style),329.7,14.8,84.4,1.8
+Kiwi (Thai style),38.2,1.3,11.6,0.4
+Chicken Breast (grilled) (Mexican style),183.4,38.4,0.0,3.5
+Potato (Indian style),74.7,1.8,17.1,0.1
+Rajma (Kidney Beans) (Mexican style),147.8,9.7,18.4,0.5
+Broccoli (Indian style),39.9,3.1,6.7,0.4
+Potato (Mexican style),89.5,2.3,17.7,0.1
+Pomegranate (Chinese style),76.7,1.8,17.9,1.3
+Spinach (Indian style),27.4,2.6,3.4,0.5
+Pomegranate (Indian style),83.3,2.0,18.5,1.3
+Blueberry (Thai style),56.0,0.7,12.3,0.3
+Black Beans (Chinese style),136.7,9.7,24.0,0.6
+Mango (Japanese style),61.4,1.0,13.6,0.5
+Rice (cooked) (Thai style),126.4,3.1,31.3,0.3
+Chickpeas (Thai style),193.7,7.5,28.0,2.8
+Noodles (Italian style),154.3,3.7,21.6,2.3
+Barley (Chinese style),336.6,10.1,73.4,2.1
+Wheat Flour (Mexican style),350.9,11.6,63.4,1.7
+Orange (Indian style),45.6,1.1,10.0,0.1
+Wheat Flour (Italian style),364.5,14.6,88.1,1.4
+Guava (Mexican style),78.6,3.3,11.3,1.1
+Noodles (Italian style),158.0,5.3,20.4,2.0
+Tofu (Italian style),71.6,9.7,1.5,5.3
+Grapes (Italian style),67.2,0.7,16.2,0.2
+Papaya (Thai style),41.9,0.6,9.2,0.3
+Apple (Indian style),49.3,0.3,15.4,0.2
+Quinoa (Japanese style),113.4,4.1,19.6,2.0
+Chapati (Indian style),129.7,3.2,17.0,3.3
+Guava (Italian style),70.9,2.7,16.5,1.0
+Papaya (Italian style),43.5,0.6,11.4,0.3
+Barley (Italian style),361.3,13.6,61.5,2.1
+Grapes (Chinese style),68.5,0.6,14.9,0.2
+Potato (Japanese style),81.3,1.9,14.5,0.1
+Cherry (Italian style),51.2,1.0,14.0,0.3
+Chapati (Mexican style),114.7,2.7,19.1,2.8
+Potato (Indian style),83.1,1.6,15.4,0.1
+Barley (Thai style),416.9,12.9,80.8,2.3
+Strawberry (Italian style),35.5,0.9,9.0,0.3
+Black Beans (Japanese style),129.6,8.9,22.7,0.5
+Dosa (Italian style),163.4,3.8,28.2,4.5
+Onion (Mexican style),39.9,1.1,8.5,0.1
+Mango (Japanese style),58.3,0.8,13.2,0.4
+Mango (Japanese style),56.5,1.0,14.1,0.4
+Chapati (Mexican style),110.0,3.6,21.3,2.9
+Onion (Japanese style),43.9,1.2,10.2,0.1
+Banana (Italian style),105.7,1.5,25.5,0.4
+Strawberry (Italian style),39.4,0.8,8.4,0.3
+Cherry (Mexican style),58.1,0.8,11.4,0.3
+Spinach (Chinese style),22.5,2.7,3.5,0.5
+Tomato (Chinese style),19.6,0.8,4.6,0.2
+Wheat Flour (Mexican style),411.8,10.5,89.9,1.4
+Noodles (Indian style),160.7,4.3,28.1,2.1
+Wheat Flour (Thai style),361.2,12.5,79.7,1.7
+Banana (Mexican style),98.4,1.2,28.0,0.3
+Chapati (Mexican style),111.2,3.6,16.4,3.5
+Fish (salmon) (Indian style),209.8,17.3,0.0,13.5
+Cauliflower (Indian style),24.8,1.7,5.2,0.3

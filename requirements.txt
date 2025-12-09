@@ -1,0 +1,27 @@
+fastapi
+uvicorn
+pydantic
+sqlalchemy
+alembic        # optional, for migrations
+python-jose[cryptography]
+passlib[bcrypt]
+pandas
+numpy
+tensorflow
+rapidfuzz
+python-multipart
+requests
+matplotlib
+scikit-learn
+seaborn
+plotly
+jupyterlab
+pytest
+pytest-asyncio
+httpx
+black
+isort
+mypy
+flake8
+
+

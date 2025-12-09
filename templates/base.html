@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{{ title or "Food Nutrition Analyzer" }}</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body class="bg-gray-100 text-gray-800 min-h-screen flex flex-col">
+
+  <!-- 🌿 Header -->
+  <header class="bg-emerald-600 text-white py-4 shadow-md">
+    <div class="max-w-6xl mx-auto flex justify-between items-center px-4">
+      <h1 class="text-2xl font-bold">🥗 Food Nutrition Analyzer</h1>
+      {% if user %}
+        <button onclick="logoutUser()" 
+          class="bg-red-500 px-4 py-2 rounded-lg hover:bg-red-600">Logout</button>
+      {% endif %}
+    </div>
+  </header>
+
+  <!-- 📄 Page content -->
+  <main class="flex-grow flex justify-center items-start py-8 px-4">
+    {% block content %}{% endblock %}
+  </main>
+
+  <script src="/static/script.js"></script>
+</body>
+</html>
+
